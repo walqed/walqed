@@ -16,15 +16,6 @@
   <img src="https://quotes-github-readme.vercel.app/api?quote=In%20this%20darkness,%20not%20even%20a%20faint%20ray%20of%20light%20can%20pierce%20through.&author=Griffith,%20Berserk&type=horizontal&theme=radical" alt="Quote" />
 </p>
 
-## 💻 Code Matrix
-<p align="center">
-  <pre>
-    .·:¨༺  Code flows like a digital river  ༻¨:·.
-    0101  let dreams = () => "reality";
-    1010  for (i in infinity) { create(); }
-    0011  const future = { now: true };
-  </pre>
-</p>
 
 ## 🎉 Thanks for Visiting!
 <p align="center">
