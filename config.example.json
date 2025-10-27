@@ -1,0 +1,73 @@
+{
+  "device": {
+    "device_id": "",
+    "screen_width": 1080,
+    "screen_height": 1920
+  },
+  "vpn": {
+    "provider": "nordvpn",
+    "config_path": "",
+    "auto_change_location": true,
+    "exclude_countries": ["Russia", "China"],
+    "change_interval_minutes": 30
+  },
+  "email": {
+    "provider": "temp-mail",
+    "api_key": "",
+    "custom_api_url": "",
+    "verification_timeout": 300
+  },
+  "registration": {
+    "min_delay": 2,
+    "max_delay": 5,
+    "click_duration_min": 150,
+    "click_duration_max": 300,
+    "use_vpn": true,
+    "clear_data": true,
+    "upload_after_registration": true,
+    "retry_attempts": 3
+  },
+  "content": {
+    "video_folder": "./assets/videos",
+    "avatar_folder": "./assets/avatars",
+    "video_formats": [".mp4", ".mov", ".avi"],
+    "avatar_formats": [".jpg", ".jpeg", ".png"],
+    "max_video_size_mb": 100,
+    "max_avatar_size_mb": 5
+  },
+  "data_generation": {
+    "locale": "en_US",
+    "password_complexity": "medium",
+    "password_length": 12,
+    "bio_style": "random",
+    "min_age": 18,
+    "max_age": 35
+  },
+  "proxy": {
+    "enabled": false,
+    "type": "http",
+    "host": "",
+    "port": 0,
+    "username": "",
+    "password": ""
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "instagram_bot.log",
+    "max_log_size_mb": 10,
+    "backup_count": 5
+  },
+  "ui": {
+    "theme": "light",
+    "language": "ru",
+    "window_width": 1200,
+    "window_height": 800,
+    "auto_save_accounts": true
+  },
+  "instagram": {
+    "package_name": "com.instagram.android",
+    "wait_timeout": 10,
+    "max_login_attempts": 3,
+    "post_upload_delay": 30
+  }
+}
